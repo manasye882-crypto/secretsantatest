@@ -228,10 +228,7 @@
     </footer>
 
     <script>
-        // =====================================================================
-        // GANTI URL DI BAWAH INI DENGAN URL WEB APP GOOGLE APPS SCRIPT KAMU
-        // =====================================================================
-        const GAS_API_URL = "PASTE_URL_WEB_APP_APPS_SCRIPT_DISINI";
+        const GAS_API_URL = "https://script.google.com/macros/s/AKfycbx1jI7cSjIOut7K0y0sn3PeUXD0PBvBM5WYjgout_9X3ooTPBvGSRzd58-VzuSfqM1b/exec";
 
         let participants = [];
         let exclusions = [];
@@ -374,10 +371,6 @@
         // --- API CALL 1: CREATE & SAVE TO SPREADSHEET ---
         async function generateDraw() {
             hideError();
-            if (GAS_API_URL.includes("PASTE_URL")) {
-                showError("Harap masukkan URL Web App Google Apps Script di dalam kode HTML terlebih dahulu.");
-                return;
-            }
             if (participants.length < 3) {
                 showError('Minimal harus ada 3 peserta.');
                 return;
